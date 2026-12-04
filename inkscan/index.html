@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>On-Device PDF Scanner & Ink Signer — InkScan</title>
+  <style>
+  :root {
+    --canvas: #F7F7F5;
+    --surface: #FFFFFF;
+    --ink: #111827;
+    --ink-2: #4B5563;
+    --border: #E5E7EB;
+    --accent: #2563EB;
+    --emerald: #10B981;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --canvas: #0C0E12;
+      --surface: #151821;
+      --ink: #F8FAFC;
+      --ink-2: #94A3B8;
+      --border: #252B3B;
+      --accent: #3B82F6;
+      --emerald: #10B981;
+    }
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "Segoe UI", Roboto, sans-serif;
+    background: var(--canvas);
+    color: var(--ink);
+    line-height: 1.65;
+    padding: 40px 20px 80px;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; }
+  header {
+    display: flex; align-items: center; justify-content: space-between;
+    padding-bottom: 24px; margin-bottom: 32px; border-bottom: 1px solid var(--border);
+  }
+  .brand { font-weight: 700; font-size: 20px; text-decoration: none; color: var(--ink); letter-spacing: -0.4px; }
+  nav { display: flex; gap: 18px; }
+  nav a { color: var(--ink-2); text-decoration: none; font-size: 14px; font-weight: 500; }
+  nav a:hover, nav a.active { color: var(--accent); }
+  h1 { font-size: 32px; letter-spacing: -0.7px; margin-bottom: 10px; line-height: 1.2; }
+  h2 { font-size: 19px; margin-top: 28px; margin-bottom: 8px; letter-spacing: -0.3px; }
+  p, li { color: var(--ink-2); font-size: 15.5px; margin-bottom: 12px; }
+  ul { padding-left: 20px; margin-bottom: 14px; }
+  .card {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 16px; padding: 24px; margin-top: 20px;
+  }
+  .badge {
+    display: inline-block; padding: 4px 10px; border-radius: 999px;
+    background: rgba(37, 99, 235, 0.12); color: var(--accent);
+    font-size: 12px; font-weight: 700; margin-bottom: 12px;
+  }
+  footer {
+    margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--border);
+    font-size: 13px; color: var(--ink-2);
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="./index.html">InkScan</a>
+      <nav>
+        <a href="./index.html" class="active">Overview</a>
+        <a href="./privacy.html" class="">Privacy</a>
+        <a href="./terms.html" class="">Terms</a>
+        <a href="./support.html" class="">Support</a>
+      </nav>
+    </header>
+    
+    <span class="badge">iOS &amp; Android · 100% On-Device</span>
+    <h1>Scan, sign, and bulk-export PDFs without ads or subscriptions.</h1>
+    <p>InkScan turns paper receipts, contracts, and forms into crisp, watermark-free PDFs directly on your phone. Sign with real ink strokes, stamp today's date, and export whole folders as a single ZIP archive in one tap.</p>
+
+    <div class="card">
+      <h2>What is Always Free</h2>
+      <ul>
+        <li>Unlimited watermark-free single-document PDF scans</li>
+        <li>On-device finger &amp; stylus ink signing with date stamps</li>
+        <li>Zero ads, zero login walls, and zero cloud uploads</li>
+      </ul>
+      <h2>InkScan Lifetime Pro ($7.99 Once)</h2>
+      <ul>
+        <li>1-Tap Bulk ZIP Export for tax receipts and expense folders</li>
+        <li>Merge multiple PDFs into one clean packet on-device</li>
+        <li>Unlimited saved signatures and custom folders</li>
+      </ul>
+    </div>
+    
+    <footer>
+      &copy; 2026 PropGroup LLC. InkScan is an independent on-device mobile application.
+    </footer>
+  </div>
+</body>
+</html>

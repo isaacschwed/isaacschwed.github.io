@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ClearRoll — Fast, Private Camera Roll Cleaner</title>
+  <style>
+    :root {
+      --bg: #090B10;
+      --card: #121620;
+      --elevated: #1A202E;
+      --border: #252E42;
+      --text: #F8FAFC;
+      --muted: #A8B3C7;
+      --accent: #0EA5E9;
+      --freed: #10B981;
+      --trash: #EF4444;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+    }
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 32px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 40px;
+    }
+    .brand {
+      font-weight: 700;
+      font-size: 18px;
+      letter-spacing: -0.02em;
+      color: var(--text);
+      text-decoration: none;
+    }
+    .nav-links {
+      display: flex;
+      gap: 20px;
+      font-size: 14px;
+    }
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .nav-links a:hover { color: var(--accent); }
+    h1 {
+      font-size: 36px;
+      line-height: 1.15;
+      letter-spacing: -0.03em;
+      margin: 0 0 16px;
+    }
+    h2 {
+      font-size: 20px;
+      margin: 32px 0 10px;
+      letter-spacing: -0.01em;
+    }
+    p, li { color: var(--muted); font-size: 15px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px;
+      margin: 24px 0;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(14, 165, 233, 0.14);
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin-top: 24px;
+    }
+    .metric {
+      font-variant-numeric: tabular-nums;
+      font-size: 26px;
+      font-weight: 700;
+      color: var(--freed);
+    }
+    a { color: var(--accent); }
+    footer {
+      margin-top: 56px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: #68758E;
+    }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="./index.html">ClearRoll</a>
+      <div class="nav-links">
+        <a href="./privacy.html">Privacy</a>
+        <a href="./terms.html">Terms</a>
+        <a href="./support.html">Support</a>
+      </div>
+    </nav>
+
+    <span class="badge">100% ON-DEVICE · ZERO ADS · NO SUBSCRIPTION</span>
+    <h1>Clean your camera roll in minutes, not $10/week.</h1>
+    <p>
+      ClearRoll is a fast, tactile photo and storage cleaner for iOS and Android. Swipe left to stage trash,
+      swipe right to keep, review everything before a single photo moves to Recently Deleted, and watch gigabytes
+      come back in real time.
+    </p>
+
+    <div class="grid">
+      <div class="card">
+        <div class="metric">50 / day</div>
+        <h2 style="margin-top:8px;">Generous Free Tier</h2>
+        <p>Swipe by month, clean screenshots, and delete up to 50 items per day with zero video ads or forced timers.</p>
+      </div>
+      <div class="card">
+        <div class="metric" style="color: var(--accent);">$6.99 once</div>
+        <h2 style="margin-top:8px;">Lifetime Pro</h2>
+        <p>One honest purchase unlocks unlimited deletes, smart burst/duplicate sweep, and large 4K video cleanup forever.</p>
+      </div>
+      <div class="card">
+        <div class="metric" style="color: var(--text);">0 bytes</div>
+        <h2 style="margin-top:8px;">Uploaded Anywhere</h2>
+        <p>No accounts, no cloud indexing, no analytics SDKs tracking your photos. Everything runs privately on your phone.</p>
+      </div>
+    </div>
+
+    <footer>
+      © 2026 PropGroup LLC · ClearRoll for iOS &amp; Android
+    </footer>
+  </div>
+</body>
+</html>
